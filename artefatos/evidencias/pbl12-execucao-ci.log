@@ -1,0 +1,44 @@
+Execucao do pipeline "CI - Qualidade Local Eats" (GitHub Actions)
+Repositorio: coder-muller/qualidade-de-software
+Run: https://github.com/coder-muller/qualidade-de-software/actions/runs/28740583322
+Evento: pull_request (branch entrega-3-pbl-9-12) - Status: success
+
+Comando: pytest tests/unit -v --cov=src
+
+============================= test session starts ==============================
+platform linux -- Python 3.12.13, pytest-9.1.1, pluggy-1.6.0
+collected 21 items
+
+tests/unit/test_desconto.py::test_sem_desconto PASSED                    [  4%]
+tests/unit/test_desconto.py::test_desconto_parcial PASSED                [  9%]
+tests/unit/test_desconto.py::test_desconto_total PASSED                  [ 14%]
+tests/unit/test_desconto.py::test_percentual_acima_de_cem_deve_falhar PASSED [ 19%]
+tests/unit/test_desconto.py::test_percentual_negativo_deve_falhar PASSED [ 23%]
+tests/unit/test_entrega.py::test_distancia_ate_tres_km_taxa_fixa PASSED  [ 28%]
+tests/unit/test_entrega.py::test_distancia_exatamente_tres_km_taxa_fixa PASSED [ 33%]
+tests/unit/test_entrega.py::test_distancia_acima_de_tres_km_com_adicional PASSED [ 38%]
+tests/unit/test_entrega.py::test_distancia_negativa_deve_falhar PASSED   [ 42%]
+tests/unit/test_gorjeta.py::test_gorjeta_padrao_dez_porcento PASSED      [ 47%]
+tests/unit/test_gorjeta.py::test_gorjeta_percentual_customizado PASSED   [ 52%]
+tests/unit/test_gorjeta.py::test_gorjeta_arredonda_para_duas_casas PASSED [ 57%]
+tests/unit/test_gorjeta.py::test_gorjeta_zero_porcento PASSED            [ 61%]
+tests/unit/test_gorjeta.py::test_valor_conta_negativo_deve_falhar PASSED [ 66%]
+tests/unit/test_gorjeta.py::test_percentual_acima_de_cem_deve_falhar PASSED [ 71%]
+tests/unit/test_gorjeta.py::test_percentual_negativo_deve_falhar PASSED  [ 76%]
+tests/unit/test_pedido.py::test_total_valido_acima_do_minimo PASSED      [ 80%]
+tests/unit/test_pedido.py::test_total_abaixo_do_minimo_deve_falhar PASSED [ 85%]
+tests/unit/test_pedido.py::test_lista_vazia_deve_falhar PASSED           [ 90%]
+tests/unit/test_pedido.py::test_preco_negativo_deve_falhar PASSED        [ 95%]
+tests/unit/test_pedido.py::test_item_sem_preco_deve_falhar PASSED        [100%]
+
+================================ tests coverage ================================
+Name              Stmts   Miss  Cover
+-------------------------------------
+src/__init__.py       0      0   100%
+src/desconto.py       9      2    78%
+src/entrega.py       10      0   100%
+src/gorjeta.py        6      0   100%
+src/pedido.py        14      0   100%
+-------------------------------------
+TOTAL                39      2    95%
+============================== 21 passed in 0.13s ==============================
