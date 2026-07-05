@@ -1,5 +1,7 @@
 # Qualidade de Software
 
+[![CI - Qualidade Local Eats](https://github.com/coder-muller/qualidade-de-software/actions/workflows/ci.yml/badge.svg)](https://github.com/coder-muller/qualidade-de-software/actions/workflows/ci.yml)
+
 ## Integrantes
 
 - Guilherme Coelho Muller
@@ -20,6 +22,7 @@ Este repositorio organiza as atividades da disciplina de Qualidade de Software d
 - `pages/` -> Page Objects para automacao Playwright
 - `features/` -> cenarios Gherkin (BDD)
 - `codegen/` -> scripts gerados com Playwright Codegen
+- `.github/workflows/` -> pipeline de integracao continua (GitHub Actions)
 
 ## Entrega 1
 
@@ -40,6 +43,17 @@ Atividades de automacao de testes (PBL 6, 7 e 8):
 | PBL 6 - Testes unitarios e TDD | [docs/aula-09.md](docs/aula-09.md) | `src/` + `tests/unit/` |
 | PBL 7 - Testes funcionais automatizados | [docs/aula-10.md](docs/aula-10.md) | Playwright + POM |
 | PBL 8 - BDD | [docs/aula-12.md](docs/aula-12.md) | Gherkin + pytest-bdd |
+
+## Entrega 3
+
+Atividades de qualidade de processo, maturidade, agilidade e integracao continua (PBL 9, 10, 11 e 12):
+
+| PBL | Documento | Conteudo |
+|-----|-----------|----------|
+| PBL 9 - Qualidade de processo | [docs/aula-14.md](docs/aula-14.md) | Mapeamento do processo + reflexao |
+| PBL 10 - Modelos de maturidade | [docs/aula-15.md](docs/aula-15.md) | Diagnostico + lacunas + melhorias |
+| PBL 11 - Qualidade em metodologias ageis | [docs/aula-16.md](docs/aula-16.md) | Praticas ageis + DoR + DoD |
+| PBL 12 - Integracao continua e gestao de defeitos | [docs/aula-17.md](docs/aula-17.md) | GitHub Actions + Issues + metricas |
 
 **App testado:** https://local-eats-unisenac.vercel.app/
 
@@ -71,4 +85,10 @@ Executar toda a suite:
 
 ```bash
 pytest tests/ -v --browser chromium
+```
+
+Relatorio de cobertura dos testes unitarios:
+
+```bash
+pytest tests/unit --cov=src
 ```

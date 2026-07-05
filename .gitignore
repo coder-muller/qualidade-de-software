@@ -6,5 +6,7 @@ venv/
 .env.local
 playwright-report/
 test-results/
+.coverage
+htmlcov/
 .env
 .DS_Store
